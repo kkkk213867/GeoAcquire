@@ -1,0 +1,18 @@
+project: GeoAcquire
+seed: 2027
+smoke_n: 200
+max_workers: 4
+reserve_cpu: 30
+conformer:
+  initial_confs: 20
+  keep_confs: 10
+  rmsd_cutoff: 0.75
+  max_mmff_iters: 500
+  use_random_coords: true
+  per_molecule_timeout_s: 45
+paths:
+  data: data
+  conformers: conformers
+  artifacts: artifacts
+  reports: reports
+  logs: logs

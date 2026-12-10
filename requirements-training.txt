@@ -1,0 +1,14 @@
+-r requirements.txt
+torch==2.13.0
+torch-geometric==2.5.0
+PyTDC==1.1.15
+pyarrow
+joblib
+tqdm
+requests
+psutil
+echo-logger==0.1.4
+PubChemPy
+ipython
+loguru
+Cython

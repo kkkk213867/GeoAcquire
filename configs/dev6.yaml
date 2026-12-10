@@ -1,0 +1,70 @@
+project: GeoAcquire
+seed: 2027
+seeds:
+- 2027
+- 2039
+- 2053
+reserve_cpu: 30
+max_workers: 4
+sample_n: 3000
+tdc_cache: data/cache/tdc
+external_cache: data/cache/external
+conformer:
+  initial_confs: 20
+  keep_confs: 10
+  rmsd_cutoff: 0.75
+  max_mmff_iters: 500
+  use_random_coords: true
+  per_molecule_timeout_s: 45
+tasks:
+- name: ESOL_Delaney
+  alias: ESOL
+  source: moleculenet_esol
+  type: regression
+  url: https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/delaney-processed.csv
+  smiles_col: smiles
+  y_col: measured log solubility in mols per litre
+  conformer_probe: true
+- name: HydrationFreeEnergy_FreeSolv
+  alias: FreeSolv
+  source: tdc
+  tdc_class: ADME
+  type: regression
+  conformer_probe: true
+- name: Lipophilicity_AstraZeneca
+  alias: Lipophilicity
+  source: tdc
+  type: regression
+- name: Solubility_AqSolDB
+  alias: TDC_AqSolDB
+  source: tdc
+  type: regression
+  conformer_probe: true
+- name: BBB_Martins
+  alias: TDC_BBB
+  source: tdc
+  type: classification
+  correct_parent_leakage: drop_train_valid_seen_in_test
+- name: QMugs_Dipole
+  alias: QMugs_dipole
+  source: qmugs_summary_stream
+  type: regression
+  url: https://libdrive.ethz.ch/index.php/s/X5vOBNSITAG5vzM/download?path=%2F&files=summary.csv
+  target_col: DFT_DIPOLE_TOT
+  conf_id: conf_00
+  sample_molecules: 5000
+  conformer_probe: true
+model:
+  n_estimators: 500
+  learning_rate: 0.03
+  num_leaves: 63
+  min_child_samples: 20
+  early_stopping_rounds: 50
+features:
+  ecfp_radius: 2
+  ecfp_bits: 2048
+paths:
+  data: data
+  artifacts: artifacts
+  reports: reports
+  logs: logs

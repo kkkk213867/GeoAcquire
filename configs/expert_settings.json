@@ -1,0 +1,24 @@
+{
+  "tdc22": {
+    "epochs": 60, "patience": 12, "batch_size": 16, "lr": 0.00005,
+    "weight_decay": 0.0001, "dropout": 0.1, "embedding_dim": 512,
+    "hidden_dim": 256, "layers": 6, "heads": 16, "num_kernel": 128,
+    "aux_weight": 0.1, "freeze_layers": 0,
+    "mmff_num_confs": 1, "mmff_max_iters": 80
+  },
+  "confirmation": {
+    "epochs": 60, "patience": 12, "batch_size": 16, "lr": 0.00005,
+    "weight_decay": 0.0001, "dropout": 0.1, "embedding_dim": 512,
+    "hidden_dim": 256, "layers": 6, "heads": 16, "num_kernel": 128,
+    "aux_weight": 0.1, "freeze_layers": 0,
+    "mmff_num_confs": 10, "mmff_max_iters": 200
+  },
+  "dev6": {
+    "epochs": 60, "patience": 12, "batch_size": 16, "lr": 0.00005,
+    "weight_decay": 0.0001, "dropout": 0.1, "embedding_dim": 512,
+    "hidden_dim": 256, "layers": 6, "heads": 16, "num_kernel": 128,
+    "aux_weight": 0.1, "freeze_layers": 0,
+    "mmff_num_confs": 10, "mmff_max_iters": 200
+  },
+  "oof": {"epochs": 45, "patience": 8, "folds": 5}
+}

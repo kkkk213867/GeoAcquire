@@ -1,0 +1,212 @@
+[
+  {
+    "file": "results/reference/acquisition_baselines.csv.gz",
+    "sha256": "a69df17b46bc976c4d3307fd239dffa708217c77d73dd0e648aa84a435061407",
+    "bytes": 94977,
+    "data_rows": 1320
+  },
+  {
+    "file": "results/reference/acquisition_baselines_by_seed.csv.gz",
+    "sha256": "e1801d67d886a5dc3a44b2413cb7911695394cb00a2f3e0cdd58d241e427bb78",
+    "bytes": 2667,
+    "data_rows": 60
+  },
+  {
+    "file": "results/reference/acquisition_baselines_by_task.csv.gz",
+    "sha256": "1e0c5bf86dc971573d85ddf06dd7e68a1ba4e59bf8cd670a7dd3eaf3ddb31448",
+    "bytes": 5506,
+    "data_rows": 264
+  },
+  {
+    "file": "results/reference/acquisition_baselines_candidate_tests.csv.gz",
+    "sha256": "c7839f8c287b188503ce64a095e629e0ee6b534e95cfe4f1218df6fb88a6ef49",
+    "bytes": 1742428,
+    "data_rows": 48840
+  },
+  {
+    "file": "results/reference/acquisition_baselines_main.csv.gz",
+    "sha256": "1afa5c5f34e7e1a8e134ccd99b9a758923a7d7d1219519d6f42a4ae9fc39f09c",
+    "bytes": 1266,
+    "data_rows": 12
+  },
+  {
+    "file": "results/reference/run_pairwise_acquisition.csv.gz",
+    "sha256": "d38a18c095b558391a6d6a65c0433464f6b018a73cc0261d42c44effc338234a",
+    "bytes": 402,
+    "data_rows": 8
+  },
+  {
+    "file": "results/reference/oracle_analysis.csv.gz",
+    "sha256": "47c8c527ecdfff220cb4d65f1bf52905c13a9b054e8211ae7dae321c0ab8244b",
+    "bytes": 87865,
+    "data_rows": 1100
+  },
+  {
+    "file": "results/reference/oracle_analysis_bottlenecks.csv.gz",
+    "sha256": "506af9da42497dff205b5dd45c13cf888a033c3d2a9c9a823af20f0238d65551",
+    "bytes": 1214,
+    "data_rows": 44
+  },
+  {
+    "file": "results/reference/oracle_analysis_by_seed.csv.gz",
+    "sha256": "108e4694479af56ef47e708d8c38e04eb41b11a1478bc6e2316dff84e4da0880",
+    "bytes": 2624,
+    "data_rows": 50
+  },
+  {
+    "file": "results/reference/oracle_analysis_by_task.csv.gz",
+    "sha256": "8a1193feed646c2a4582ff353804cd0621decac3a9407053e0ad832ff3bf5b17",
+    "bytes": 7075,
+    "data_rows": 220
+  },
+  {
+    "file": "results/reference/oracle_analysis_main.csv.gz",
+    "sha256": "5a42a58633253577ba1f16f1462c377511ebbc8c2d4d32ed36bf1b88226f6cd3",
+    "bytes": 1251,
+    "data_rows": 10
+  },
+  {
+    "file": "results/reference/oracle_analysis_oracle_candidate_tests.csv.gz",
+    "sha256": "aaa0fdc137ebb38e7740d6bfae3170ac7df32cba524222c7d61a77a1d7e085c3",
+    "bytes": 701336,
+    "data_rows": 16280
+  },
+  {
+    "file": "results/reference/betting_benchmark.csv.gz",
+    "sha256": "0df28556be552e02a5f4d4d1c693138d6df4eef27a258e8b35b7cab3c1776e12",
+    "bytes": 131580,
+    "data_rows": 1760
+  },
+  {
+    "file": "results/reference/betting_benchmark_by_seed.csv.gz",
+    "sha256": "5f10a80389b19bdef4468626da1d98a00370c28cee95b0ea954dda9a2f59728e",
+    "bytes": 3695,
+    "data_rows": 80
+  },
+  {
+    "file": "results/reference/betting_benchmark_by_task.csv.gz",
+    "sha256": "b9a6c439e4f28cc0e9bc1d8d3a4aaa7dddca95263c5718d9f85df37ac46d137f",
+    "bytes": 9089,
+    "data_rows": 352
+  },
+  {
+    "file": "results/reference/betting_benchmark_candidate_tests.csv.gz",
+    "sha256": "79176e9061e71ca864fce2ff3a97baa1303c3c5d3da516b01bf03365cc11cccb",
+    "bytes": 2217858,
+    "data_rows": 65120
+  },
+  {
+    "file": "results/reference/betting_benchmark_main.csv.gz",
+    "sha256": "7fbfb62dc5e085c79bc93b96fa363c1127277b3072a54f490065660b383ac456",
+    "bytes": 1637,
+    "data_rows": 16
+  },
+  {
+    "file": "results/reference/run_betting_validity_audit.csv.gz",
+    "sha256": "50c1243f7313af86207f1dcccebb4c3781b23deb677ee31e583f9c9702f567c1",
+    "bytes": 820,
+    "data_rows": 36
+  },
+  {
+    "file": "results/reference/deferral_benchmark.csv.gz",
+    "sha256": "7eb3855a0241312fedad0dcc558230c9693974d649c0f352e13beb2b52826f8e",
+    "bytes": 96900,
+    "data_rows": 880
+  },
+  {
+    "file": "results/reference/deferral_benchmark_by_seed.csv.gz",
+    "sha256": "d1a864f9cb6bbf2ae9036ed5832cfb96d6e1c687a31d9952a0760145f1513ec7",
+    "bytes": 2118,
+    "data_rows": 40
+  },
+  {
+    "file": "results/reference/deferral_benchmark_by_task.csv.gz",
+    "sha256": "90c0c336baa62a05c1cfa2d989179744c7ec0ee8365c735b5eace70b6624561c",
+    "bytes": 8428,
+    "data_rows": 176
+  },
+  {
+    "file": "results/reference/deferral_benchmark_candidate_tests.csv.gz",
+    "sha256": "0ff624af2a446c1ccc185ea3e5a73cdc1a114d122dd5d824dd62977ba4c7af95",
+    "bytes": 1233218,
+    "data_rows": 32560
+  },
+  {
+    "file": "results/reference/deferral_benchmark_main.csv.gz",
+    "sha256": "4641a1d0f145e77f76a90018f8eea3dcef3e7beb4ac1152fe628fcb9511176d1",
+    "bytes": 1004,
+    "data_rows": 8
+  },
+  {
+    "file": "results/reference/runtime_betting.csv.gz",
+    "sha256": "1436ffcb335255ffd0618a055b42bc63cb0a18932450e56b288e1091f23cc8ce",
+    "bytes": 748,
+    "data_rows": 5
+  },
+  {
+    "file": "results/reference/calibration_sweep.csv.gz",
+    "sha256": "d24fdbf77da054b6bb23be64879394a55a93b346a5c9c52d6a0ebd2083acad71",
+    "bytes": 181346,
+    "data_rows": 2640
+  },
+  {
+    "file": "results/reference/calibration_sweep_candidate_tests.csv.gz",
+    "sha256": "8240e26cb3ac09ca9e79829574a66ca812d2c832462901a4fe232d9d8cae2d4a",
+    "bytes": 3703437,
+    "data_rows": 97680
+  },
+  {
+    "file": "results/reference/oracle_betting.csv.gz",
+    "sha256": "97b90e70fcf76a2eefb1a924dbe29ad567f5aa02ee914196a41c0dde9308f3b1",
+    "bytes": 20686,
+    "data_rows": 220
+  },
+  {
+    "file": "results/reference/oracle_betting_by_task.csv.gz",
+    "sha256": "cb98001f845b308478865234d7c2bd83c248b04b0a74d8ea2c6d820b79ac3145",
+    "bytes": 3170,
+    "data_rows": 44
+  },
+  {
+    "file": "results/reference/oracle_betting_candidate_tests.csv.gz",
+    "sha256": "e34405b655ea24335c0c81e29409b7f6cf165b8be744fe450618ffd8104881e8",
+    "bytes": 350872,
+    "data_rows": 8140
+  },
+  {
+    "file": "results/reference/oracle_betting_main.csv.gz",
+    "sha256": "2ae612bed4fbff2955a100e60b81bc769f635398f5b550cf3ce888539c5598ef",
+    "bytes": 443,
+    "data_rows": 2
+  },
+  {
+    "file": "results/reference/confirmation_benchmark.csv.gz",
+    "sha256": "9f62a81b86fe07ba5c42420dee9a44c889063c1c2e51fc7c53aee6de3af086b2",
+    "bytes": 4431,
+    "data_rows": 80
+  },
+  {
+    "file": "results/reference/confirmation_benchmark_by_seed.csv.gz",
+    "sha256": "ac1e34721ff386a62891aa3ab3b10929e196585de6f69fffca8d31e42f6b63ff",
+    "bytes": 1409,
+    "data_rows": 40
+  },
+  {
+    "file": "results/reference/confirmation_benchmark_by_task.csv.gz",
+    "sha256": "3bce379245352e556c72ea8208755549a10a97c59c5d19818032f184cbad68c7",
+    "bytes": 1109,
+    "data_rows": 16
+  },
+  {
+    "file": "results/reference/confirmation_benchmark_candidate_tests.csv.gz",
+    "sha256": "21dd91abe93fa3cc9037a3ea0dba96149009c90c19542395e66b758bdf1811df",
+    "bytes": 131928,
+    "data_rows": 2960
+  },
+  {
+    "file": "results/reference/confirmation_benchmark_main.csv.gz",
+    "sha256": "02c8c610ed15586ac817e9292f12b18a000374d6978cfc0b8724a3dd32784445",
+    "bytes": 697,
+    "data_rows": 8
+  }
+]

@@ -1,0 +1,45 @@
+project: GeoAcquire
+seed: 2027
+seeds:
+- 2027
+- 2039
+- 2053
+- 2063
+- 2081
+reserve_cpu: 30
+max_workers: 4
+tdc_cache: data/cache/tdc
+external_cache: data/cache/external
+tasks:
+- name: MoleculeNet_BACE_Classification
+  alias: MNET_BACE
+  source: moleculenet_csv
+  type: classification
+  url: https://hf-mirror.com/datasets/scikit-fingerprints/MoleculeNet_BACE/resolve/main/bace.csv
+  cache_file: bace.csv
+  smiles_col: SMILES
+  y_col: label
+  exclude_parent_ids_path: data/external/historical_molecular_exclusions.csv
+- name: MoleculeNet_Tox21_NR_AhR
+  alias: MNET_TOX21_AhR
+  source: moleculenet_csv
+  type: classification
+  url: https://ghfast.top/https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/tox21.csv.gz
+  cache_file: tox21.csv.gz
+  smiles_col: smiles
+  y_col: NR-AhR
+  exclude_parent_ids_path: data/external/historical_molecular_exclusions.csv
+model:
+  n_estimators: 500
+  learning_rate: 0.03
+  num_leaves: 63
+  min_child_samples: 20
+  early_stopping_rounds: 50
+features:
+  ecfp_radius: 2
+  ecfp_bits: 2048
+paths:
+  data: data
+  artifacts: artifacts
+  reports: reports
+  logs: logs

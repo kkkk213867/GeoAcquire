@@ -1,0 +1,98 @@
+project: GeoAcquire
+seed: 2027
+seeds:
+- 2027
+- 2039
+- 2053
+- 2063
+- 2081
+reserve_cpu: 30
+max_workers: 4
+sample_n: 3000
+tdc_cache: data/cache/tdc
+external_cache: data/cache/external
+tasks:
+- name: Caco2_Wang
+  alias: TDC22_Caco2
+  type: regression
+  correct_parent_leakage: drop_train_valid_seen_in_test
+- name: HIA_Hou
+  alias: TDC22_HIA
+  type: classification
+- name: Pgp_Broccatelli
+  alias: TDC22_Pgp
+  type: classification
+- name: Bioavailability_Ma
+  alias: TDC22_Bioavailability
+  type: classification
+- name: Lipophilicity_AstraZeneca
+  alias: TDC22_Lipophilicity
+  type: regression
+- name: Solubility_AqSolDB
+  alias: TDC22_AqSolDB
+  type: regression
+- name: BBB_Martins
+  alias: TDC22_BBB
+  type: classification
+  correct_parent_leakage: drop_train_valid_seen_in_test
+- name: PPBR_AZ
+  alias: TDC22_PPBR
+  type: regression
+- name: VDss_Lombardo
+  alias: TDC22_VDss
+  type: regression
+- name: CYP2D6_Veith
+  alias: TDC22_CYP2D6_Veith
+  type: classification
+- name: CYP3A4_Veith
+  alias: TDC22_CYP3A4_Veith
+  type: classification
+- name: CYP2C9_Veith
+  alias: TDC22_CYP2C9_Veith
+  type: classification
+- name: CYP2D6_Substrate_CarbonMangels
+  alias: TDC22_CYP2D6_Substrate
+  type: classification
+- name: CYP3A4_Substrate_CarbonMangels
+  alias: TDC22_CYP3A4_Substrate
+  type: classification
+- name: CYP2C9_Substrate_CarbonMangels
+  alias: TDC22_CYP2C9_Substrate
+  type: classification
+- name: Half_Life_Obach
+  alias: TDC22_Half_Life
+  type: regression
+- name: Clearance_Microsome_AZ
+  alias: TDC22_Clearance_Microsome
+  type: regression
+- name: Clearance_Hepatocyte_AZ
+  alias: TDC22_Clearance_Hepatocyte
+  type: regression
+- name: hERG
+  alias: TDC22_hERG
+  type: classification
+  correct_parent_leakage: drop_train_valid_seen_in_test
+- name: AMES
+  alias: TDC22_AMES
+  type: classification
+  correct_parent_leakage: drop_train_valid_seen_in_test
+- name: DILI
+  alias: TDC22_DILI
+  type: classification
+- name: LD50_Zhu
+  alias: TDC22_LD50
+  type: regression
+model:
+  n_estimators: 500
+  learning_rate: 0.03
+  num_leaves: 63
+  min_child_samples: 20
+  early_stopping_rounds: 50
+features:
+  ecfp_radius: 2
+  ecfp_bits: 2048
+paths:
+  data: data
+  artifacts: artifacts
+  reports: reports
+  logs: logs
